@@ -36,8 +36,9 @@ Forma parte de un **portafolio académico y profesional** orientado a la prácti
 ```text
 recursividadJava/
 ├── src/
-│   └── ejercicio01/factorialRecursivo.java
+│   └── ejercicio01FactorialRecursivo/factorialRecursivo.java
 └── README.md
+
 
 Autor
 Cristian Alexis Lucio Narváez
