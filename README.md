@@ -31,6 +31,10 @@ Forma parte de un **portafolio académico y profesional** orientado a la prácti
 - **Recursividad** → definición, caso base, llamada recursiva, ejemplo práctico con factorial.  
 
 ---
+## Tecnologías usadas
+- Java
+- JDK (Java Development Kit)
+- NetBeans IDE
 
 ## Estructura del proyecto
 ```text
