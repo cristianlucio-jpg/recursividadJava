@@ -1,4 +1,4 @@
-package ejercicio01;
+package ejercicio01FactorialRecursivo;
 
 import java.util.Scanner;
 
@@ -39,14 +39,15 @@ public class factorialRecursivo {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese un número: ");
+        System.out.print("Ingrese un número entero: ");
         int numeroIngresado = teclado.nextInt();
 
         // Se calcula el factorial usando recursividad
         long factorialCalculado = calcularFactorial(numeroIngresado);
 
         // Se muestra el resultado
-        System.out.println("El factorial de " + numeroIngresado + " es: " + factorialCalculado);
+        System.out.println("El factorial de " + numeroIngresado 
+        + " es: " + factorialCalculado);
 
         teclado.close(); // Se cierra el recurso Scanner
     }
